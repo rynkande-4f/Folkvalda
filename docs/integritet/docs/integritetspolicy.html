@@ -32,14 +32,14 @@
 <body>
 <main>
 <header>
-  <a href="./">Folkvalda</a>
-  <nav><a href="https://rynkande-4f.github.io/Folkvalda/villkor/docs/stod.html">Stöd</a><a href="https://rynkande-4f.github.io/Folkvalda/villkor/docs/anvandarvillkor.html">Användarvillkor</a><a href="https://rynkande-4f.github.io/Folkvalda/integritet/docs/integritetspolicy.html">Integritetspolicy</a></nav>
+  <a href="/Folkvalda/villkor/docs/stod.html">Folkvalda</a>
+  <nav><a href="/Folkvalda/villkor/docs/stod.html">Stöd</a><a href="/Folkvalda/villkor/docs/anvandarvillkor.html">Användarvillkor</a><a href="/Folkvalda/integritet/docs/integritetspolicy.html">Integritetspolicy</a></nav>
 </header>
 <h1>Integritetspolicy</h1>
 <p class="meta">Gäller appen Folkvalda för iPhone, iPad och Mac samt den här webbplatsen. Version 1, 6 september 2026.</p>
 
 <h2>Det korta svaret</h2>
-<p>Folkvalda samlar inte in några personuppgifter om dig. Appen har inget konto, ingen inloggning och ingen egen server. Det du gör i appen, till exempel vilka ämnen du följer och vilken valkrets du valt, sparas på din enhet och i ditt eget iCloud. Vi kan inte se det, och vi vill inte kunna det.</p>
+<p>Folkvalda samlar inte in några personuppgifter om dig. Appen har inget konto och ingen inloggning, och ingen server hos oss tar emot något om dig. Det du gör i appen, till exempel vilka ämnen du följer och vilken valkrets du valt, sparas på din enhet och i ditt eget iCloud. Vi kan inte se det, och vi vill inte kunna det.</p>
 <p>Resten av den här sidan förklarar i detalj vad som sker på enheten och vilka tjänster appen pratar med, så att du kan bedöma det själv.</p>
 
 <h2>Vem som ansvarar</h2>
@@ -80,7 +80,7 @@
 </ul>
 
 <h2>Funktioner på enheten som kan förväxlas med insamling</h2>
-<p><strong>Notiser</strong> skapas lokalt på enheten när appen i bakgrunden ser att riksdagen beslutat något i ett ämne du följer. Ingen push-tjänst används och ingen server vet att notisen skickats.</p>
+<p><strong>Notiser</strong> skapas lokalt på enheten när appen i bakgrunden ser att riksdagen beslutat något i ett ämne du följer. För att appen ska vakna i tid läser en liten tjänst hos oss riksdagens offentliga lista över beslut och ändrar en post i appens publika databas hos Apple (CloudKit) när ett nytt beslut kommit. Apple skickar då en tyst signal till appen, som själv läser listan och avgör på enheten om beslutet rör dina ämnen. Posten innehåller bara vilka beslut som fattats. Tjänsten vet inte vilka som har appen, vad någon följer eller om en notis visats.</p>
 <p><strong>Widgets, Siri-genvägar och Spotlight</strong> läser ur appens egna data på enheten.</p>
 <p><strong>Klarspråkssammanfattningar</strong> av dokument, där enheten stödjer det, görs av Apples språkmodell på enheten. Dokumenttexten skickas inte till någon server för sammanfattning.</p>
 <p><strong>Spara i Bilder</strong> lägger till delningskortet i ditt bildbibliotek när du ber om det. Appen läser inte dina bilder.</p>
